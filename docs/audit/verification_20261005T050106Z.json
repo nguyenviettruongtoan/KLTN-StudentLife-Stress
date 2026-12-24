@@ -1,0 +1,82 @@
+{
+  "timestamp": "20261005T050106Z",
+  "synthetic_tests_only": false,
+  "checks": [
+    {
+      "command": [
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\.venv\\Scripts\\python.exe",
+        "tools/verify_migration.py",
+        "--source-parity"
+      ],
+      "returncode": 0,
+      "stdout": "Source parity 0 inner 0 True True\nSource parity 0 inner 1 True True\nSource parity 0 inner 2 True True\nSource parity 0 outer 0 True True\nSource parity 3 inner 0 True True\nSource parity 3 inner 1 True True\nSource parity 3 inner 2 True True\nSource parity 3 outer 0 True True\n",
+      "stderr": "",
+      "seconds": 5.253124300041236
+    },
+    {
+      "command": [
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\.venv\\Scripts\\python.exe",
+        "experiments/week05_baselines.py",
+        "--config",
+        "configs/week05_baselines_v2.yaml",
+        "--mode",
+        "quick",
+        "--output",
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\outputs\\week05\\baseline_v2\\quick\\verified_20261005T050106Z"
+      ],
+      "returncode": 0,
+      "stdout": "START tree__reference_kbest__fold0 candidates 2\nDONE tree__reference_kbest__fold0\nOutput: C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\outputs\\week05\\baseline_v2\\quick\\verified_20261005T050106Z\n",
+      "stderr": "",
+      "seconds": 4.093819999950938
+    },
+    {
+      "command": [
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\.venv\\Scripts\\python.exe",
+        "experiments/week05_baselines.py",
+        "--config",
+        "configs/week05_baselines_v2.yaml",
+        "--mode",
+        "quick",
+        "--output",
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\outputs\\week05\\baseline_v2\\quick\\verified_20261005T050106Z"
+      ],
+      "returncode": 0,
+      "stdout": "RESUME tree__reference_kbest__fold0\nOutput: C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\outputs\\week05\\baseline_v2\\quick\\verified_20261005T050106Z\n",
+      "stderr": "",
+      "seconds": 3.2310327000450343
+    },
+    {
+      "command": [
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\.venv\\Scripts\\python.exe",
+        "experiments/week06_toa.py",
+        "--config",
+        "configs/week06_toa.yaml",
+        "--mode",
+        "quick",
+        "--output",
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\outputs\\week06\\toa_original\\quick\\verified_20261005T050106Z"
+      ],
+      "returncode": 0,
+      "stdout": "START compact_tree_all58_seed0_fold0\nDONE compact_tree_all58_seed0_fold0\nSTART compact_tree_stress_only_seed0_fold0\nDONE compact_tree_stress_only_seed0_fold0\nSTART compact_tree_rank_kbest_seed0_fold0\nDONE compact_tree_rank_kbest_seed0_fold0\nSTART compact_tree_toa_seed11_fold0\nDONE compact_tree_toa_seed11_fold0\nSTART compact_tree_random_seed11_fold0\nDONE compact_tree_random_seed11_fold0\nSTART compact_tree_random_matched_k_seed11_fold0\nDONE compact_tree_random_matched_k_seed11_fold0\nSTART v2_bridge_tree_v2_kbest_seed0_fold0\nDONE v2_bridge_tree_v2_kbest_seed0_fold0\nSTART v2_bridge_tree_all_raw_seed0_fold0\nDONE v2_bridge_tree_all_raw_seed0_fold0\nSTART v2_bridge_tree_toa_seed11_fold0\nDONE v2_bridge_tree_toa_seed11_fold0\nSTART v2_bridge_tree_random_seed11_fold0\nDONE v2_bridge_tree_random_seed11_fold0\nSTART v2_bridge_tree_random_matched_k_seed11_fold0\nDONE v2_bridge_tree_random_matched_k_seed11_fold0\nOutput: C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\outputs\\week06\\toa_original\\quick\\verified_20261005T050106Z\n",
+      "stderr": "",
+      "seconds": 5.779300099937245
+    },
+    {
+      "command": [
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\.venv\\Scripts\\python.exe",
+        "experiments/week06_toa.py",
+        "--config",
+        "configs/week06_toa.yaml",
+        "--mode",
+        "quick",
+        "--output",
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\outputs\\week06\\toa_original\\quick\\verified_20261005T050106Z"
+      ],
+      "returncode": 0,
+      "stdout": "RESUME compact_tree_all58_seed0_fold0\nRESUME compact_tree_stress_only_seed0_fold0\nRESUME compact_tree_rank_kbest_seed0_fold0\nRESUME compact_tree_toa_seed11_fold0\nRESUME compact_tree_random_seed11_fold0\nRESUME compact_tree_random_matched_k_seed11_fold0\nRESUME v2_bridge_tree_v2_kbest_seed0_fold0\nRESUME v2_bridge_tree_all_raw_seed0_fold0\nRESUME v2_bridge_tree_toa_seed11_fold0\nRESUME v2_bridge_tree_random_seed11_fold0\nRESUME v2_bridge_tree_random_matched_k_seed11_fold0\nOutput: C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\outputs\\week06\\toa_original\\quick\\verified_20261005T050106Z\n",
+      "stderr": "",
+      "seconds": 4.725104000070132
+    }
+  ],
+  "success": true
+}

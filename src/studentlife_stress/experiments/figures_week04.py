@@ -1,0 +1,78 @@
+"""Migrated from Week4 notebook; original byte-for-byte source is in archive.
+Only UTF-8 and deterministic artifact serialization are normalized here.
+"""
+from studentlife_stress.utils.io import write_csv
+from studentlife_stress.features.aggregation import *
+
+def figure_save(out, name):
+    plt.tight_layout()
+    plt.savefig(out / 'figures' / name, dpi=170, bbox_inches='tight')
+    plt.close()
+
+def plots(out, stress, daily, samples, sensitivity, X, train, test, xt, names, counts):
+    plt.rcParams.update({'font.size': 10, 'axes.spines.top': False, 'axes.spines.right': False})
+    a = pd.DataFrame(AUDIT)
+    if 'gap_median_s' in a:
+        fig, ax = plt.subplots(figsize=(10, 5))
+        a.groupby('source').gap_median_s.median().dropna().sort_values().plot.barh(ax=ax, color='#386C9A')
+        ax.set_xscale('log')
+        ax.set_xlabel('Median distinct timestamp gap (seconds, log)')
+        ax.set_title('09. Native sampling cadence; do not use one retry threshold')
+        figure_save(out, '09_sampling_cadence.png')
+    g = a.groupby('source')[['raw_rows', 'exact_duplicates']].sum().sort_values('raw_rows')
+    fig, ax = plt.subplots(figsize=(10, 10))
+    ax.barh(g.index, g.raw_rows, color='#386C9A')
+    ax.set_xscale('log')
+    ax.set_xlabel('Raw rows (log scale)')
+    ax.set_title('01. Inventory by source')
+    figure_save(out, '01_inventory.png')
+    fig, ax = plt.subplots(figsize=(10, 5))
+    r = g.exact_duplicates / g.raw_rows * 100
+    r.nlargest(15).sort_values().plot.barh(ax=ax, color='#B46B43')
+    ax.set_xlabel('Exact duplicate rows (%)')
+    ax.set_title('02. Exact duplication; close timestamps are not automatically duplicates')
+    figure_save(out, '02_duplicates.png')
+    heat = stress.assign(day=stress.day.dt.tz_localize(None)).groupby(['uid', 'day']).size().unstack()
+    heat = heat.reindex(columns=pd.date_range(heat.columns.min(), heat.columns.max()))
+    fig, ax = plt.subplots(figsize=(14, 8))
+    im = ax.imshow(heat.notna(), aspect='auto', interpolation='nearest', cmap='Blues')
+    ax.set_yticks(range(len(heat)), heat.index, fontsize=7)
+    ticks = np.linspace(0, len(heat.columns) - 1, 8, dtype=int)
+    ax.set_xticks(ticks, [str(heat.columns[i].date()) for i in ticks], rotation=30)
+    ax.set_title('03. Days with a valid Stress EMA (local time)')
+    figure_save(out, '03_stress_coverage.png')
+    fig, ax = plt.subplots(figsize=(8, 4))
+    stress.level_num.value_counts().reindex([5, 4, 1, 2, 3], fill_value=0).plot.bar(ax=ax, color='#386C9A')
+    ax.set_xticklabels(['5 Great', '4 Good', '1 Little', '2 Definitely', '3 Stressed out'], rotation=15)
+    ax.set_ylabel('Responses after cleaning')
+    ax.set_title('04. Correct ordinal order of raw Stress codes')
+    figure_save(out, '04_stress_codes.png')
+    fig, ax = plt.subplots(figsize=(9, 5))
+    sensitivity.set_index('protocol')[['low', 'medium', 'high']].plot.bar(stacked=True, ax=ax, color=['#5A9C80', '#D4A750', '#B75C62'])
+    ax.set_ylabel('Eligible person-windows')
+    ax.set_title('05. Label coverage sensitivity (not model performance)')
+    figure_save(out, '05_window_sensitivity.png')
+    fig, ax = plt.subplots(figsize=(10, 7))
+    (X.iloc[train].isna().mean() * 100).nlargest(20).sort_values().plot.barh(ax=ax, color='#386C9A')
+    ax.set_xlabel('Missing in TRAIN (%)')
+    ax.set_title('06. Missingness before train-only imputation')
+    ax.tick_params(axis='y', labelsize=7)
+    figure_save(out, '06_missingness_train.png')
+    fig, ax = plt.subplots(figsize=(8, 4))
+    counts.reindex(columns=['low', 'medium', 'high'], fill_value=0).plot.bar(ax=ax, color=['#5A9C80', '#D4A750', '#B75C62'])
+    ax.set_ylabel('Person-windows')
+    ax.set_title('07. Fixed participant-group holdout')
+    figure_save(out, '07_split_classes.png')
+    numeric = X.select_dtypes(include=np.number)
+    cols = [c for c in numeric if numeric[c].iloc[train].nunique() > 3][:4]
+    if cols:
+        fig, axes = plt.subplots(1, 2, figsize=(11, 4))
+        axes[0].boxplot([X[c].iloc[train].dropna() for c in cols])
+        axes[0].set_xticks(range(1, len(cols) + 1), list(range(1, len(cols) + 1)))
+        ix = [list(names).index('num__' + c) for c in cols]
+        axes[1].boxplot([xt[:, i] for i in ix])
+        axes[1].set_xticks(range(1, len(cols) + 1), list(range(1, len(cols) + 1)))
+        axes[0].set_title('08a. Raw training features')
+        axes[1].set_title('08b. Median imputation + RobustScaler')
+        figure_save(out, '08_scaling.png')
+        (out / 'scaling_figure_features.json').write_text(json.dumps(cols, indent=2), encoding='utf-8')

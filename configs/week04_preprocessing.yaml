@@ -1,0 +1,6 @@
+extends: common.yaml
+experiment: week04
+raw_dir: dataset
+output_dir: data/processed/week04/rebuilt_v2
+# Label/window constants are frozen in features/aggregation.py and windows.py.
+# Changing them is a new research protocol, not a migration option.

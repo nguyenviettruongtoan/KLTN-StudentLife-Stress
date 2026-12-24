@@ -1,0 +1,17 @@
+{
+  "timestamp": "20261005T042112Z",
+  "synthetic_tests_only": false,
+  "checks": [
+    {
+      "command": [
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\.venv\\Scripts\\python.exe",
+        "tools/verify_migration.py"
+      ],
+      "returncode": 1,
+      "stdout": "tree 0 PASS\nrf 0 PASS\nsvm_rbf 0 PASS\nxgb 0 DIFF\ntree 1 PASS\nrf 1 PASS\nsvm_rbf 1 PASS\nxgb 1 PASS\ntree 2 PASS\nrf 2 PASS\nsvm_rbf 2 PASS\nxgb 2 PASS\ntree 3 PASS\nrf 3 PASS\nsvm_rbf 3 PASS\nxgb 3 DIFF\ntree 4 PASS\nrf 4 PASS\nsvm_rbf 4 PASS\nxgb 4 PASS\nAll V2 choices match: False\n",
+      "stderr": "",
+      "seconds": 11.226458800025284
+    }
+  ],
+  "success": false
+}

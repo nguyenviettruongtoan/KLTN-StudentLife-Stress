@@ -1,0 +1,321 @@
+{
+  "time": "2026-10-05T04:21:23.864901+00:00",
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.2.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "PyYAML": "6.0.3"
+  },
+  "source_preservation": [
+    {
+      "original": "tuan4.ipynb",
+      "archived": "notebooks/archive/week04/tuan4.ipynb",
+      "sha256": "99315989a3442aa474f6616ea1901570c6510a8a7f0fa1d6a9203247d2e6e537",
+      "bytes": 1142331,
+      "status": "moved",
+      "verified": true
+    },
+    {
+      "original": "studentlife-c-i-thi-n-tu-n-5.ipynb",
+      "archived": "notebooks/archive/week05/studentlife-c-i-thi-n-tu-n-5.ipynb",
+      "sha256": "4ae9e8d1563b37c1285a73b8232b42938adc4425438baad1def0994a4441a986",
+      "bytes": 1283271,
+      "status": "moved",
+      "verified": true
+    },
+    {
+      "original": "studentlife-tuan6-toa.ipynb",
+      "archived": "notebooks/archive/week06/studentlife-tuan6-toa.ipynb",
+      "sha256": "7340b6f6c887d174cdcc1d7e60ed86d12f5993abc6dbbe6fc0f24dd38136d4a4",
+      "bytes": 1567754,
+      "status": "moved",
+      "verified": true
+    },
+    {
+      "original": "KHDL_KLTN_12_chinh_s.docx",
+      "archived": "reports/proposal/KHDL_KLTN_12_chinh_s.docx",
+      "sha256": "af01331890bacb93a12901469e5de10219210518f6ff706a4c1b53b14398f5c7",
+      "bytes": 2981562,
+      "status": "moved",
+      "verified": true
+    },
+    {
+      "original": "promptVS.docx",
+      "archived": "docs/audit/promptVS.docx",
+      "sha256": "665607a12d50038249b5118291378609cdbfa70f4c1ae788a532414458c28de2",
+      "bytes": 27244,
+      "status": "copied_source_open_in_Word",
+      "verified": true
+    },
+    {
+      "original": "BaoCao_TienDo_Tuan4.docx",
+      "archived": "reports/weekly/week04/BaoCao_TienDo_Tuan4.docx",
+      "sha256": "8e25a7861fa88028e746b652a04843783ea9bb71a140df82762352291603bd8e",
+      "bytes": 688155,
+      "status": "moved",
+      "verified": true
+    },
+    {
+      "original": "BaoCao_TienDo_Tuan5.docx",
+      "archived": "reports/weekly/week05/BaoCao_TienDo_Tuan5.docx",
+      "sha256": "1e8acfe19a7990c30e2a454513fa53bc991f9b81ddd4ebf424efe8d4cda75827",
+      "bytes": 309049,
+      "status": "moved",
+      "verified": true
+    },
+    {
+      "original": "BaoCao_TienDo_Tuan6.docx",
+      "archived": "reports/weekly/week06/BaoCao_TienDo_Tuan6.docx",
+      "sha256": "357bbbbea60c6985fec8d17acf34eb21bd1f279de678f961a10d95f2b6017d71",
+      "bytes": 417561,
+      "status": "moved",
+      "verified": true
+    }
+  ],
+  "input_hashes": {
+    "X_train_raw.csv.gz": "73e516f3d0272b2f352613fb6bc7ee3756b7f03062a173232f4a4a1470850165",
+    "metadata_train.csv": "f50e21c5a2d6bb2d98a24f2ecdd10e33f6c2605ef38bf7587d25c72319ecae67",
+    "inner_group_folds.json": "281dd0ccc539fce54ac70582bfcb39d93ffbb8ab673fdaa674b1d060c1a488ca",
+    "feature_dtypes.json": "41c538505d5d51b5ac3e8ee4ebe4bf77bea10fe3740b680004dc088a7c7b68a4",
+    "rebuilt_identity.json": "375ca48e8b845cdc99d63abf4dc7cb026c2bcbc5816c48157f7ccaec6ad70747",
+    "protocol": "854e689d44faafdf4573d803a5bcc61bbb323f60aef88f2bddc92fcb5b8ced58"
+  },
+  "source_hashes": {
+    "studentlife_stress/__init__.py": "ca086319c99ca1b889433261ef4d4dfb7a8b2f293b9664de68bb2369f7948010",
+    "studentlife_stress/data/__init__.py": "cc9864a6250d9488acdb0387bdcca93715117740f4107d9291aaa2d5dd5d7160",
+    "studentlife_stress/data/load.py": "74b69091ce19791af220594ca96a0e9d774a88de41758f3a385c6fe60be08473",
+    "studentlife_stress/data/splits.py": "5697485c0dada34c9cfbf381bcd4fc7d026ea1b7355cc231a9e12842e82f6866",
+    "studentlife_stress/data/validation.py": "1b7004b977aeeb6ae06aaa761ad996858e7cb5d49e39a5e5671754768e3de80d",
+    "studentlife_stress/data/week04_export.py": "e99ec24e5015f050ae4b95e4571c309e7352d3eb7bd90a902aa853bdcbe4f255",
+    "studentlife_stress/experiments/__init__.py": "cc9864a6250d9488acdb0387bdcca93715117740f4107d9291aaa2d5dd5d7160",
+    "studentlife_stress/experiments/baseline_artifacts.py": "2b67d5dbd956f60f8daeaad05cce69943557d7c50a4a34e48009aa2e70a25cc7",
+    "studentlife_stress/experiments/baseline_plan.py": "d42ab6ecbd2c83776110c971dd7a49a81e9577536411963ddf0de06a3273e27c",
+    "studentlife_stress/experiments/benchmarks.py": "21e67cae2d08be6208335d0a49f4ced52c8a4d2850bdacf73fcda8f00db2dd0c",
+    "studentlife_stress/experiments/common.py": "3cda972adf6cc102374e7d005b550c3917771d61e9121421647e90e37dbfe8ec",
+    "studentlife_stress/experiments/figures_week04.py": "64f53ea1a96faf9a6680654b0c716291f07dd7f56bd0e68b07a9702ca53bad0f",
+    "studentlife_stress/experiments/fitness.py": "5c03b5dcad8b8e91402530a39ea754b4ce259b50d893aa4d2702c8d891c46cb2",
+    "studentlife_stress/experiments/plots.py": "e1e0dec5eb703023d5791e1d9875bc91141f7ff04918bc548b3a8802c9ddaab2",
+    "studentlife_stress/experiments/runner.py": "83cace6b1d8a9235f3727c53fa2d65e0c0504f129dbbcf317e65bf0f972cb81c",
+    "studentlife_stress/experiments/week04.py": "259ba8bd8b7b6c18fa5b02cb1ff6132e2660ca1aecb57698573eb91483d31f76",
+    "studentlife_stress/experiments/week05.py": "da3d43ff672e17a17ff069b6c79a2cba5db3e55f17421f4c42a9e365f8054db1",
+    "studentlife_stress/experiments/week06.py": "40d579da99041bbcec904203ce75191d7ff0f6cff3a2989bd835d78e30cae3ea",
+    "studentlife_stress/features/__init__.py": "cc9864a6250d9488acdb0387bdcca93715117740f4107d9291aaa2d5dd5d7160",
+    "studentlife_stress/features/aggregation.py": "cef246a10de992077999754aa35e4a819de6314f4c8172a10efc8ef5daeabd94",
+    "studentlife_stress/features/feature_sets.py": "251d074ef177ddb09b768558b4fc59c61d9bb6a1babdc617940dbaa680bf1826",
+    "studentlife_stress/features/grouped.py": "ef5c20e22d19ae4ece4dc76ae203200623dbf1d21b0f0df49c88a5aa939e2963",
+    "studentlife_stress/features/preprocessing.py": "01fb63c14c0920fc44da10502412d9d96e21daa577f808b57b3472897cfeeb27",
+    "studentlife_stress/features/selection.py": "44ca5689bc701ee27bee5782991d36c59d1a91002a12ba626c07ea058d5210e2",
+    "studentlife_stress/features/windows.py": "da48952950a4fb5dace7a1a51636c40d3569876b7f18161554adfc26335dac6b",
+    "studentlife_stress/metrics/__init__.py": "cc9864a6250d9488acdb0387bdcca93715117740f4107d9291aaa2d5dd5d7160",
+    "studentlife_stress/metrics/classification.py": "395115c0aab6c9a237863f518cc2a0870e89d30709d442e1f08b1b9a174f038c",
+    "studentlife_stress/models/__init__.py": "cc9864a6250d9488acdb0387bdcca93715117740f4107d9291aaa2d5dd5d7160",
+    "studentlife_stress/models/baselines.py": "c6331f6095bcbad1cb25baf064c8063dae680e87ee25efae07775639959600db",
+    "studentlife_stress/models/compact.py": "626f4b5ffbdb4b887eb73915d90034d2d44b2af9ea7aa9fe0d99ba600bc1e884",
+    "studentlife_stress/optimization/__init__.py": "cc9864a6250d9488acdb0387bdcca93715117740f4107d9291aaa2d5dd5d7160",
+    "studentlife_stress/optimization/controls.py": "dd70810b86ba6d1c49271b7d0f790b13093ef6d90917ce55eda1979d42c3357d",
+    "studentlife_stress/optimization/toa.py": "3c7116384d1e9744ce7398a0f77cdd97df94c55301911efb0fcd7fa37f67c058",
+    "studentlife_stress/utils/__init__.py": "cc9864a6250d9488acdb0387bdcca93715117740f4107d9291aaa2d5dd5d7160",
+    "studentlife_stress/utils/hashing.py": "0c7390d1e1cb539241b1745acf90112bdf62fbd509778826688f1bb5944e1858",
+    "studentlife_stress/utils/io.py": "3d4f2d377a66d9370fa5af87112914d6c82abb0a784ce055329864dc3163a8a1",
+    "studentlife_stress/utils/seeds.py": "23fd0aede151bdc6772ea69cf0a20509acaa28ab79321942f2756d217c2c431b"
+  },
+  "verification": [
+    {
+      "model": "tree",
+      "fold": 0,
+      "inner_f1": 0.6377485985329123,
+      "outer_f1": 0.24,
+      "expected_inner_f1": 0.6377485985329123,
+      "expected_outer_f1": 0.24,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "rf",
+      "fold": 0,
+      "inner_f1": 0.7181975613348163,
+      "outer_f1": 0.24691358024691357,
+      "expected_inner_f1": 0.7181975613348163,
+      "expected_outer_f1": 0.24691358024691357,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "svm_rbf",
+      "fold": 0,
+      "inner_f1": 0.6497168771678575,
+      "outer_f1": 0.6196296296296296,
+      "expected_inner_f1": 0.6497168771678575,
+      "expected_outer_f1": 0.6196296296296296,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "xgb",
+      "fold": 0,
+      "inner_f1": 0.6743827160493826,
+      "outer_f1": 0.2955555555555555,
+      "expected_inner_f1": 0.6654446197380612,
+      "expected_outer_f1": 0.2955555555555555,
+      "matches_saved_predictions_and_f1": false
+    },
+    {
+      "model": "tree",
+      "fold": 1,
+      "inner_f1": 0.4977818477818478,
+      "outer_f1": 0.49350649350649345,
+      "expected_inner_f1": 0.4977818477818478,
+      "expected_outer_f1": 0.49350649350649345,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "rf",
+      "fold": 1,
+      "inner_f1": 0.47116796936198385,
+      "outer_f1": 0.634920634920635,
+      "expected_inner_f1": 0.47116796936198385,
+      "expected_outer_f1": 0.634920634920635,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "svm_rbf",
+      "fold": 1,
+      "inner_f1": 0.42081425917632814,
+      "outer_f1": 0.7474747474747474,
+      "expected_inner_f1": 0.42081425917632814,
+      "expected_outer_f1": 0.7474747474747474,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "xgb",
+      "fold": 1,
+      "inner_f1": 0.46862273528940196,
+      "outer_f1": 0.49350649350649345,
+      "expected_inner_f1": 0.46862273528940196,
+      "expected_outer_f1": 0.49350649350649345,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "tree",
+      "fold": 2,
+      "inner_f1": 0.4878556751422027,
+      "outer_f1": 0.4926406926406927,
+      "expected_inner_f1": 0.4878556751422027,
+      "expected_outer_f1": 0.4926406926406927,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "rf",
+      "fold": 2,
+      "inner_f1": 0.4929576596243263,
+      "outer_f1": 0.5457875457875457,
+      "expected_inner_f1": 0.4929576596243263,
+      "expected_outer_f1": 0.5457875457875457,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "svm_rbf",
+      "fold": 2,
+      "inner_f1": 0.4679097609954163,
+      "outer_f1": 0.543997668997669,
+      "expected_inner_f1": 0.4679097609954163,
+      "expected_outer_f1": 0.543997668997669,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "xgb",
+      "fold": 2,
+      "inner_f1": 0.49806181472848143,
+      "outer_f1": 0.5476190476190477,
+      "expected_inner_f1": 0.49806181472848143,
+      "expected_outer_f1": 0.5476190476190477,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "tree",
+      "fold": 3,
+      "inner_f1": 0.5344048955160066,
+      "outer_f1": 0.5655172413793104,
+      "expected_inner_f1": 0.5344048955160066,
+      "expected_outer_f1": 0.5655172413793104,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "rf",
+      "fold": 3,
+      "inner_f1": 0.5754514911377656,
+      "outer_f1": 0.446236559139785,
+      "expected_inner_f1": 0.5754514911377656,
+      "expected_outer_f1": 0.446236559139785,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "svm_rbf",
+      "fold": 3,
+      "inner_f1": 0.57576512086316,
+      "outer_f1": 0.4437229437229437,
+      "expected_inner_f1": 0.57576512086316,
+      "expected_outer_f1": 0.4437229437229437,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "xgb",
+      "fold": 3,
+      "inner_f1": 0.5977513227513227,
+      "outer_f1": 0.36607142857142855,
+      "expected_inner_f1": 0.6075396825396826,
+      "expected_outer_f1": 0.2626262626262626,
+      "matches_saved_predictions_and_f1": false
+    },
+    {
+      "model": "tree",
+      "fold": 4,
+      "inner_f1": 0.5305161050775086,
+      "outer_f1": 0.36321839080459767,
+      "expected_inner_f1": 0.5305161050775086,
+      "expected_outer_f1": 0.36321839080459767,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "rf",
+      "fold": 4,
+      "inner_f1": 0.5240276123571318,
+      "outer_f1": 0.6666666666666666,
+      "expected_inner_f1": 0.5240276123571318,
+      "expected_outer_f1": 0.6666666666666666,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "svm_rbf",
+      "fold": 4,
+      "inner_f1": 0.5118828271764961,
+      "outer_f1": 0.4949832775919732,
+      "expected_inner_f1": 0.5118828271764961,
+      "expected_outer_f1": 0.4949832775919732,
+      "matches_saved_predictions_and_f1": true
+    },
+    {
+      "model": "xgb",
+      "fold": 4,
+      "inner_f1": 0.5460870733366489,
+      "outer_f1": 0.5952380952380952,
+      "expected_inner_f1": 0.5460870733366489,
+      "expected_outer_f1": 0.5952380952380952,
+      "matches_saved_predictions_and_f1": true
+    }
+  ],
+  "all_v2_choices_match": false,
+  "dtype_counts": {
+    "float64": 869,
+    "int64": 460,
+    "object": 144
+  },
+  "dtype_hash_if_int32_normalized": "41c538505d5d51b5ac3e8ee4ebe4bf77bea10fe3740b680004dc088a7c7b68a4",
+  "original_dtype_hash": "41c538505d5d51b5ac3e8ee4ebe4bf77bea10fe3740b680004dc088a7c7b68a4",
+  "test_read": false,
+  "limitation": "Original compressed X and full historical output ZIPs are missing. This verifies stored V2 predictions, not equality of every feature value."
+}

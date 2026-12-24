@@ -1,0 +1,64 @@
+{
+  "time": "2026-10-05T05:01:11.653083+00:00",
+  "checks": [
+    {
+      "fold": 0,
+      "stage": "inner",
+      "split": 0,
+      "matrices_and_features_match": true,
+      "predictions_match": true
+    },
+    {
+      "fold": 0,
+      "stage": "inner",
+      "split": 1,
+      "matrices_and_features_match": true,
+      "predictions_match": true
+    },
+    {
+      "fold": 0,
+      "stage": "inner",
+      "split": 2,
+      "matrices_and_features_match": true,
+      "predictions_match": true
+    },
+    {
+      "fold": 0,
+      "stage": "outer",
+      "split": 0,
+      "matrices_and_features_match": true,
+      "predictions_match": true
+    },
+    {
+      "fold": 3,
+      "stage": "inner",
+      "split": 0,
+      "matrices_and_features_match": true,
+      "predictions_match": true
+    },
+    {
+      "fold": 3,
+      "stage": "inner",
+      "split": 1,
+      "matrices_and_features_match": true,
+      "predictions_match": true
+    },
+    {
+      "fold": 3,
+      "stage": "inner",
+      "split": 2,
+      "matrices_and_features_match": true,
+      "predictions_match": true
+    },
+    {
+      "fold": 3,
+      "stage": "outer",
+      "split": 0,
+      "matrices_and_features_match": true,
+      "predictions_match": true
+    }
+  ],
+  "all_match": true,
+  "test_read": false,
+  "interpretation": "Original archived Week5 code and migrated code run on identical rebuilt inputs/environment. This does not prove identity to the missing Kaggle X artifact."
+}

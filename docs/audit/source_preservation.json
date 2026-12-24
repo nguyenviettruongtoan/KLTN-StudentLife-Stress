@@ -1,0 +1,58 @@
+[
+  {
+    "original": "tuan4.ipynb",
+    "archived": "notebooks/archive/week04/tuan4.ipynb",
+    "sha256": "99315989a3442aa474f6616ea1901570c6510a8a7f0fa1d6a9203247d2e6e537",
+    "bytes": 1142331,
+    "status": "moved"
+  },
+  {
+    "original": "studentlife-c-i-thi-n-tu-n-5.ipynb",
+    "archived": "notebooks/archive/week05/studentlife-c-i-thi-n-tu-n-5.ipynb",
+    "sha256": "4ae9e8d1563b37c1285a73b8232b42938adc4425438baad1def0994a4441a986",
+    "bytes": 1283271,
+    "status": "moved"
+  },
+  {
+    "original": "studentlife-tuan6-toa.ipynb",
+    "archived": "notebooks/archive/week06/studentlife-tuan6-toa.ipynb",
+    "sha256": "7340b6f6c887d174cdcc1d7e60ed86d12f5993abc6dbbe6fc0f24dd38136d4a4",
+    "bytes": 1567754,
+    "status": "moved"
+  },
+  {
+    "original": "KHDL_KLTN_12_chinh_s.docx",
+    "archived": "reports/proposal/KHDL_KLTN_12_chinh_s.docx",
+    "sha256": "af01331890bacb93a12901469e5de10219210518f6ff706a4c1b53b14398f5c7",
+    "bytes": 2981562,
+    "status": "moved"
+  },
+  {
+    "original": "promptVS.docx",
+    "archived": "docs/audit/promptVS.docx",
+    "sha256": "665607a12d50038249b5118291378609cdbfa70f4c1ae788a532414458c28de2",
+    "bytes": 27244,
+    "status": "copied_source_open_in_Word"
+  },
+  {
+    "original": "BaoCao_TienDo_Tuan4.docx",
+    "archived": "reports/weekly/week04/BaoCao_TienDo_Tuan4.docx",
+    "sha256": "8e25a7861fa88028e746b652a04843783ea9bb71a140df82762352291603bd8e",
+    "bytes": 688155,
+    "status": "moved"
+  },
+  {
+    "original": "BaoCao_TienDo_Tuan5.docx",
+    "archived": "reports/weekly/week05/BaoCao_TienDo_Tuan5.docx",
+    "sha256": "1e8acfe19a7990c30e2a454513fa53bc991f9b81ddd4ebf424efe8d4cda75827",
+    "bytes": 309049,
+    "status": "moved"
+  },
+  {
+    "original": "BaoCao_TienDo_Tuan6.docx",
+    "archived": "reports/weekly/week06/BaoCao_TienDo_Tuan6.docx",
+    "sha256": "357bbbbea60c6985fec8d17acf34eb21bd1f279de678f961a10d95f2b6017d71",
+    "bytes": 417561,
+    "status": "moved"
+  }
+]

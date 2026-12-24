@@ -1,0 +1,22 @@
+{
+  "timestamp": "20261005T042005Z",
+  "synthetic_tests_only": true,
+  "checks": [
+    {
+      "command": [
+        "C:\\DS\\HK7\\KLTN\\VSCodeKLTN\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "--tb=short",
+        "-p",
+        "no:cacheprovider"
+      ],
+      "returncode": 0,
+      "stdout": "..........................                                               [100%]\n26 passed in 20.33s\n",
+      "stderr": "",
+      "seconds": 21.366397300036624
+    }
+  ],
+  "success": true
+}

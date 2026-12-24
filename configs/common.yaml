@@ -1,0 +1,8 @@
+protocol: configs/protocols/frozen_protocol.json
+choices: configs/protocols/v2_fold_choices.json
+input_dir: data/processed/week04/rebuilt_v2
+# Rebuilt runs are labelled separately; historical identity requires original hashes.
+input_identity: rebuilt
+mode: full
+seed: 42
+threads: 1

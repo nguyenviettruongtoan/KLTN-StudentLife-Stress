@@ -1,0 +1,9 @@
+extends: common.yaml
+experiment: week05
+output_dir: outputs/week05/baseline_v2
+models: [tree, rf, svm_rbf, xgb]
+quick:
+  models: [tree]
+  folds: [0]
+  jobs: [tree__reference_kbest]
+  candidate_limit: 2

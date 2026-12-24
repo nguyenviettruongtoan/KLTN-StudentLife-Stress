@@ -1,0 +1,17 @@
+extends: common.yaml
+experiment: week06
+output_dir: outputs/week06/toa_original
+branches: [compact, v2_bridge]
+models: [tree, rf, svm_rbf, xgb]
+search_seeds: [11, 22, 33]
+population: 10
+iterations: 20
+budget: 300
+verify_v2: true
+quick:
+  models: [tree]
+  folds: [0]
+  search_seeds: [11]
+  population: 4
+  iterations: 2
+  budget: 12
